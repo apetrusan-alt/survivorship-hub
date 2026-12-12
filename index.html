@@ -738,7 +738,7 @@ function buildMatrix(){
 }
 
 function buildCards(){
-  $("#cards").innerHTML = CARDS.map(c=>`<article class="card"><h3>${esc(c.h)}</h3><p>${c.p}</p><div>${tags(c.src)}</div></article>`).join("");
+  $("#cards").innerHTML = CARDS.map(c=>`<article class="card"><h3>${esc(c.h)}</h3><p>${c.p}</p></article>`).join("");
 }
 
 function buildRefs(){
