@@ -402,7 +402,7 @@ details.example li{margin:4px 0}
 <footer class="wrap">
   <div class="fund"><svg class="euflag" viewBox="0 0 54 36" role="img" aria-label="Flag of the European Union"><rect width="54" height="36" fill="#003399"/><defs><path id="eu-s" fill="#ffcc00" d="M0-2l.59 1.19 1.31.19-.95.93.22 1.31L0 1l-1.17.62.22-1.31-.95-.93 1.31-.19z"/></defs><use href="#eu-s" x="27.00" y="6.00"/><use href="#eu-s" x="33.00" y="7.61"/><use href="#eu-s" x="37.39" y="12.00"/><use href="#eu-s" x="39.00" y="18.00"/><use href="#eu-s" x="37.39" y="24.00"/><use href="#eu-s" x="33.00" y="28.39"/><use href="#eu-s" x="27.00" y="30.00"/><use href="#eu-s" x="21.00" y="28.39"/><use href="#eu-s" x="16.61" y="24.00"/><use href="#eu-s" x="15.00" y="18.00"/><use href="#eu-s" x="16.61" y="12.00"/><use href="#eu-s" x="21.00" y="7.61"/></svg><b>Co-funded by<br>the European Union</b></div>
   <p>EUnetCCC Joint Action is co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Health and Digital Executive Agency (HaDEA). Neither the European Union nor the granting authority can be held responsible for them.</p>
-  <p>Working material for EUnetCCC Task 8.2.7, built from IF-SurvHub v2 and the Brussels teaming (17–18 September 2026). Items tagged with a TWG come from that TWG’s own material. Items marked <span class="prop" style="margin:0">proposed</span> were placed at this step by this overview (from guidelines, JANE-2 or by analogy with TWG material) and are open for review by the TWG that owns the domain, or by the task team for cross-cutting items.</p>
+  <p>Working material for EUnetCCC Task 8.2.7, built from IF-SurvHub and the Brussels teaming (17–18 September 2026). Items tagged with a TWG come from that TWG’s own material. Items marked <span class="prop" style="margin:0">proposed</span> were placed at this step by this overview (from guidelines, JANE-2 or by analogy with TWG material) and are open for review by the TWG that owns the domain, or by the task team for cross-cutting items.</p>
 </footer>
 
 <div class="scrim" id="scrim" hidden></div>
@@ -431,7 +431,7 @@ details.example li{margin:4px 0}
 
 <script>
 const REFS = {
-  IF:{tag:"IF",t:"task",g:"Task documents",c:"EUnetCCC Task 8.2.7. EU Cancer Survivorship Care Implementation Framework (IF-SurvHub), working document v2, 2026. Includes the mapping survey of 36 centres in 25 countries, the HUB workflow and the Maria Ionescu case demonstration."},
+  IF:{tag:"IF",t:"task",g:"Task documents",c:"EUnetCCC Task 8.2.7. EU Cancer Survivorship Care Implementation Framework (IF-SurvHub), working document, 2026. Includes the mapping survey of 36 centres in 25 countries, the HUB workflow and the Maria Ionescu case demonstration."},
   TWG3:{tag:"TWG3",t:"twg",g:"Task documents",c:"TWG 3 Social care. Minimal set of social care processes and structures in CCCs, post-Malta version, March 2026."},
   TWG11P:{tag:"TWG4",t:"twg",g:"Task documents",c:"Exercise-based prehabilitation (evidence report and activity template) and Rehabilitation care activity template, 2026 (prepared as TWG 1.1, now TWG 4)."},
   TWG2H:{tag:"TWG2",t:"twg",g:"Task documents",c:"Peterson M (Skåne University Hospital CCC). TWG 2 homework: ACT-based group psychological rehabilitation with integrated psycho-education, 2026."},
@@ -445,6 +445,7 @@ const REFS = {
   JANE2CO:{tag:"JANE-2",t:"jane",g:"Brussels teaming, 17–18 Sept 2026",c:"Villanova L. Multi-disciplinary and cross-institutional coordination of survivorship care. JANE-2 Task 7.3 (ACC), Brussels 2026."},
   CUSL:{tag:"CUSL",t:"meet",g:"Brussels teaming, 17–18 Sept 2026",c:"de Ville de Goyet M. Pediatric and AYA survivors: risk stratification, experience from CUSL (Cliniques universitaires Saint-Luc). Brussels 2026."},
   AYA:{tag:"CUSL",t:"meet",g:"Brussels teaming, 17–18 Sept 2026",c:"Poiré X. Lost in transition: from peds to AYA to long-term. Cliniques universitaires Saint-Luc, Brussels 2026."},
+  BXS1:{tag:"IOCN",t:"task",g:"Brussels teaming, 17–18 Sept 2026",c:"Petrușan A. Session 1: purpose and outputs of screening at three levels (nutrition, TWG 1, the task as a whole). IOCN, Brussels 2026."},
   NCCNG:{tag:"NCCN",t:"lit",g:"Guidelines and literature",c:"National Comprehensive Cancer Network. NCCN Clinical Practice Guidelines in Oncology: Survivorship, current version (nccn.org). Defines a cancer survivor from the time of diagnosis through the balance of life."},
   NCCN25:{tag:"NCCN 2025",t:"lit",g:"Guidelines and literature",c:"Sanft T, et al. NCCN Guidelines Insights: Survivorship, Version 2.2025. J Natl Compr Canc Netw 2025;23(6):208–217."},
   VAZ22:{tag:"ESMO 2022",t:"lit",g:"Guidelines and literature",c:"Vaz-Luis I, et al. ESMO Expert Consensus Statements on Cancer Survivorship. Ann Oncol 2022;33(11):1119–1133."},
@@ -498,10 +499,10 @@ const STEPS = [
   core:["Trained patient navigator (nurse, psychologist or social worker)"],
   extra:["Psycho-oncologist","Social worker","Dietitian or nutrition-trained clinician","Physiotherapist"],
   extraLabel:"On a positive screen",
-  handover:"Baseline survivorship profile with flags: distress, cognition, fatigue, nutrition, function, social and financial need, smoking and alcohol, cardiovascular risk, fertility wish, hereditary risk, age-related vulnerability; trial eligibility.",
+  handover:"Baseline survivorship profile with flags: distress, cognition, fatigue, nutrition, function, social and financial need, smoking and alcohol, cardiovascular risk, fertility wish, hereditary risk, age-related vulnerability; trial eligibility. Each flag is recorded with tool, score and date, the action, its owner and the re-screening date.",
   ex:["DT 6/10; worry, body image and fatigue flagged","COST 18; 45 km from the centre (transport barrier); medical leave initiated","History and staging confirmed; BRCA panel ordered (negative)","Survivorship file opened, named navigator assigned, GP notified"]
 },
-{ n:2, ph:"a", name:"MDT", timing:"Treatment decision · “Tumour Board or MDT” in IF-SurvHub v2",
+{ n:2, ph:"a", name:"MDT", timing:"Treatment decision · “Tumour Board or MDT” in IF-SurvHub",
   q:"Which treatment, and what will it mean for this person’s life after treatment?",
   purpose:"The multidisciplinary team decides treatment. The navigator presents the survivorship flags, so late-effect prevention, supportive care and fertility are decided before treatment starts, while they can still change outcomes.",
   screenTitle:"Assessments the MDT triggers",
@@ -536,7 +537,8 @@ const STEPS = [
   screenTitle:"Re-screening",
   screen:[
     {d:"nut",tool:"MST or PG-SGA SF",thr:"Every cycle or every 2–4 weeks; weekly during RT for head and neck and GI; symptom-driven reassessment",who:"Nurse, navigator or patient (self-report)",src:["TWG11N"]},
-    {d:"nut",tool:"Event triggers (apply at any step)",thr:"Hospital admission, new treatment line, recurrence, unintentional weight change ≥5%",who:"Any team member",src:["TWG11N"]},
+    {d:"gen",tool:"Event-triggered re-screening across all domains (applies at any step)",thr:"Any significant event, e.g. hospital admission, new treatment line, recurrence → repeat the multimodal screen",who:"Navigator",src:["BXS1"],p:1},
+    {d:"nut",tool:"Nutrition event triggers (apply at any step)",thr:"Hospital admission, new treatment line, recurrence, unintentional weight change ≥5%",who:"Any team member",src:["TWG11N"]},
     {d:"psy",tool:"GAD-7 or HADS anxiety subscale",thr:"Before major surgery, first chemotherapy, RT start · GAD-7 ≥10, HADS ≥8 → psycho-oncology assessment",who:"Nurse, psycho-oncology",src:["TWG2S"]},
     {d:"psy",tool:"Distress Thermometer or HADS, repeated by phase",thr:"Each new treatment phase or cycle transition; favour HADS or the non-somatic PHQ-9 items",who:"Nurse, navigator",src:["TWG2S"]},
     {d:"pa",tool:"EXCEEDS algorithm (medical clearance, triage to an exercise setting) and red flags; if bone metastases: skeletal stability (Mirels for long bones, SINS for spine)",thr:"Before any exercise prescription · Mirels ≤7 low fracture risk · SINS 0–6 stable, 7–12 potentially unstable, 13–18 unstable",who:"Physiotherapist, exercise professional",src:["TWG11E"]},
@@ -575,7 +577,7 @@ const STEPS = [
   risk:true, pscp:true,
   actions:[
     {d:"nav",items:[["Coordinate the Survivorship Board (chaired by the treating oncologist); deliver the care plan and a pocket guide to the patient and the GP",["IF","TWG12"]]]},
-    {d:"late",items:[["Assign the risk level at the Survivorship Board, using the TWG 1 medical risk groups",["IF","TWG12","JANE2RS"]]]},
+    {d:"late",items:[["Assign the risk level at the Survivorship Board, using the TWG 1 medical risk groups",["IF","TWG12","JANE2RS"]],["Exposure summary (treatments received, cumulative doses where relevant) and the surveillance schedule derived from it, kept for life in a portable format that survives a change of hospital or country: the passport logic used by PanCare and JANE-2 for paediatric survivors, adapted for adults",["BXS1"],1]]},
     {d:"soc",items:[["Assess every survivor for medical rehabilitation need, inform all and support access where needed",["IF","TWG3"]]]},
     {d:"gen",items:[["Primary care handover: named GP, shared-care responsibilities, re-entry criteria",["IF","JANE2CO"]],["Paediatric-onset and AYA survivors: survivorship passport for every survivor; transition to adult care planned from the end of therapy and done when ready (readiness assessment, e.g. TRAQ, usually from age 16), joint “warm hand-over” consultation, named coordinator, check that the transfer is completed",["AYA","CUSL","TWG12"],1]]}
   ],
@@ -583,7 +585,7 @@ const STEPS = [
   extra:["Rehabilitation physician","Fertility specialist","Pain / palliative care","Sexual health","Physiotherapy","Genetics liaison","Dietitian (proposed)","Late-effects specialist (proposed)"],
   extraLabel:"As needed",
   handover:"Care plan issued to patient and GP; risk level with follow-up setting and care lead; named coordinator; red flags and re-entry criteria.",
-  ex:["Treatment summary finalised; six late effects mapped with monitoring (cardiotoxicity, bone health, cognitive impairment, chronic fatigue, menopausal symptoms, lymphoedema)","Follow-up calendar: every 3 months → every 6 months → annual","CBT referral for fear of recurrence; sexual health counselling","Return to work 50% → 75% → 100%; COST re-screen at 3 and 6 months; nutrition and exercise prescription","Risk category: medium (IF-SurvHub scale: low, medium, high). Plan delivered to patient, navigator file and GP"]
+  ex:["Treatment summary finalised; six late effects mapped with monitoring (cardiotoxicity, bone health, cognitive impairment, chronic fatigue, menopausal symptoms, lymphoedema)","Follow-up calendar: every 3 months → every 6 months → annual","CBT referral for fear of recurrence; sexual health counselling","Return to work 50% → 75% → 100%; COST re-screen at 3 and 6 months; nutrition and exercise prescription","Risk category: intermediate (medium on the IF-SurvHub scale). Plan delivered to patient, navigator file and GP"]
 },
 { n:5, ph:"e", name:"Follow-up", timing:"Years 1–5 after primary treatment, by risk level",
   q:"Is the plan still right for this person?",
@@ -595,6 +597,7 @@ const STEPS = [
     {d:"gen",tool:"EORTC QLQ-SURV100 at the first post-treatment follow-up visit, then periodically; remote PROMs and telehealth",thr:"First follow-up visit, then per care plan",who:"Navigator",src:["IF"]},
     {d:"gen",tool:"FACT-Cog and EORTC QLQ-FA12, compared with the intake baseline",thr:"Persistent cognitive complaints → neuropsychological assessment",who:"Navigator",src:["IF"]},
     {d:"nut",tool:"Nutrition re-screen for undernutrition (MST or PG-SGA SF) and overnutrition (BMI); body composition where available",thr:"Every visit, at least annually",who:"Nurse, dietitian",src:["TWG11N"]},
+    {d:"nut",tool:"Sarcopenic obesity: muscle loss hidden by normal or high BMI",thr:"Muscle strength or mass checked regardless of BMI (SARC-F, handgrip; CT, BIA or DXA where available, as for sarcopenia); definition and timing for survivors to be set by TWG 4",who:"Nurse, dietitian",src:["BXS1","TWG11N"],p:1},
     {d:"pa",tool:"Self-reported physical activity and functional deficits (PROMs)",thr:"Deficit → physiotherapy referral",who:"Patient, nurse",src:["TWG11P"]},
     {d:"soc",tool:"Social care follow-up screening",thr:"Changes tracked, navigation adapted",who:"Social worker",src:["IF","TWG3"]},
     {d:"late",tool:"Risk-based surveillance for late effects, recurrence and second primaries; cardiovascular risk factors (blood pressure, lipids, glucose, weight)",thr:"Per risk level and care plan triggers; cardiovascular risk at least annually",who:"Oncologist or GP by risk level",src:["IF","TWG12","PHASES"]},
@@ -650,11 +653,11 @@ const BANDS = [
 ];
 
 const MATRIX = [
-  {d:"nav",name:"Navigation",twg:"Pillar across all TWGs",cells:["Intake screen, baseline profile, trial information","Presents survivorship flags","Continuity across services","Coordinates the Survivorship Board","Coordinates CCC and GP","Safety net and re-entry"]},
-  {d:"late",name:"Comorbidities and medical follow-up",twg:"TWG 1",cells:["Comorbidities and comorbidity score, medication plan, CV risk factors, reproductive plans, age","Baseline cardiac, renal and hearing function; baseline DXA; fertility counselling; geriatric assessment","Toxicity monitoring; cumulative dose record","Treatment summary; late-effect map; risk level (TWG 1 risk groups)","Late effects, recurrence and second primaries; CV risk factors; follow-up packages per risk group (in development)","Lifelong LTFU after high-risk exposures; second-cancer screening; comorbidity care with GP"]},
+  {d:"nav",name:"Navigation",twg:"Across all TWGs",cells:["Intake screen, baseline profile, trial information","Presents survivorship flags","Continuity across services","Coordinates the Survivorship Board","Coordinates CCC and GP","Safety net and re-entry"]},
+  {d:"late",name:"Comorbidities and medical follow-up",twg:"TWG 1",cells:["Comorbidities and comorbidity score, medication plan, CV risk factors, reproductive plans, age","Baseline cardiac, renal and hearing function; baseline DXA; fertility counselling; geriatric assessment","Toxicity monitoring; cumulative dose record","Treatment summary and portable exposure summary; late-effect map; risk level (TWG 1 risk groups)","Late effects, recurrence and second primaries; CV risk factors; follow-up packages per risk group (in development)","Lifelong LTFU after high-risk exposures; second-cancer screening; comorbidity care with GP"]},
   {d:"psy",name:"Onco-psychological care",twg:"TWG 2",cells:["Distress Thermometer + Problem List","Psychosocial risks at the MDT; anxiety screen at the treatment decision","Anxiety screen before treatment starts; DT or HADS by phase; counselling, CBT, groups","Full battery: DT, HADS or PHQ-9/GAD-7, FCRI-SF","DT at check-in; FCRI-SF, Body Image Scale; coping with the way back to normal","Mental health and QoL; FCRI-SF at annual review"]},
   {d:"soc",name:"Occupational, educational, vocational and social care",twg:"TWG 3",cells:["Social needs screening with personal assessment; COST","Social care professional in the MDT (Level 2)","Counselling; household, childcare and travel costs; financial navigation; work-rights information","Social and work plan; rehabilitation access","Follow-up screening; vocational counselling and retraining","Reintegration; financial health; right to be forgotten"]},
-  {d:"nut",name:"Nutrition",twg:"TWG 4 · from malnutrition treatment to healthy eating",cells:["MST or PG-SGA SF","PG-SGA + GLIM; nutrition plan; prehabilitation and ERAS nutrition","Re-screen every cycle or 2–4 weeks; event triggers; GI side effects","Nutritional reassessment; status and re-screen date in the plan","Re-screen for under- and overnutrition; persisting GI effects","Healthy eating and weight; body composition"]},
+  {d:"nut",name:"Nutrition",twg:"TWG 4 · from malnutrition treatment to healthy eating",cells:["MST or PG-SGA SF","PG-SGA + GLIM; nutrition plan; prehabilitation and ERAS nutrition","Re-screen every cycle or 2–4 weeks; event triggers; GI side effects","Nutritional reassessment; status and re-screen date in the plan","Re-screen for under- and overnutrition, including sarcopenic obesity; persisting GI effects","Healthy eating and weight; body composition"]},
   {d:"pa",name:"Physical activity and rehabilitation",twg:"TWG 4 · prehabilitation, exercise, rehabilitation",cells:["STEADI falls screen; SARC-F","6MWT, handgrip, PROM; prehabilitation","Exercise with safety screening; activity on the wards; physiotherapy screen for inpatients","Functional reassessment; rehabilitation need","Activity PROMs; rehabilitation for CIPN, fatigue, surgery-related effects","Regular physical activity"]},
   {d:"ces",name:"Nicotine and alcohol cessation",twg:"TWG 4",cells:["Smoking history and alcohol use; cessation support offered","Cessation built into the treatment plan","Cessation and alcohol-reduction programmes","Prevention prescription in the plan","Status reviewed; relapse support; programmes started","Cessation programmes; status reviewed"]}
 ];
@@ -665,6 +668,9 @@ const CARDS = [
   {h:"The treatment summary is built during treatment",p:"Cumulative doses, RT fields and complications are the core of the care plan and of risk stratification. They have to be captured as treatment happens, in the same record that follow-up will use.",src:["IF","MAYE14"]},
   {h:"End of treatment is where care fragments",p:"TWG 2 calls it the most under-screened moment, and JANE-2 links poor handovers to survivors lost to follow-up. In the CUSL Brussels paediatric cohort treated in 2010–2021, <strong>47%</strong> of surviving patients attended a first long-term follow-up visit; among brain tumour survivors who did not attend, <strong>two thirds</strong> were followed by other specialists outside the LTFU clinic. The HUB is designed to hold this transition.",src:["TWG2S","JANE2RS","CUSL"]},
   {h:"One coordinator, one dynamic risk profile",p:"JANE-2 recommends a designated coordinator who keeps continuity throughout the survivorship journey, and risk stratification that is continuously reviewed and updated.",src:["JANE2CO","JANE2RS"]},
+  {h:"Three operations, three outputs",p:"Risk stratification predicts future harm from known exposures and characteristics. Functional screening measures current status with a validated tool. Needs assessment asks what the patient wants addressed. Current practice often mixes them. The distinction was introduced at the Brussels teaming as a common reference for the TWGs, and the HUB brings the three results together in one risk and needs profile.",src:["BXS1"]},
+  {h:"Screening detects, stratifies, triggers and tracks",p:"In every domain, screening has four functions: detect a need or risk the patient may not report; stratify, assigning a level that decides the pathway (community, shared care, specialist); trigger a defined action by a defined person within a defined time; track, re-measuring so the pathway can be adjusted. In the HUB this is one multimodal screen at intake, repeated at defined stages, with domain-specific deep dives triggered by its result.",src:["BXS1"]},
+  {h:"Every result has an action, an owner and a date",p:"For each domain the HUB records what was measured, with which tool, when, and the result; the risk level and its basis; the need identified; the action, its owner and the date; and the re-screening date. Results are stored as structured, coded data rather than free text, so that stratification can be recalculated when new results arrive, centres can benchmark across the network and the Implementation Framework can be evaluated.",src:["BXS1"]},
   {h:"One pathway addresses fragmentation",p:"Navigators at <strong>44%</strong> of the 36 surveyed centres, primary care coordination at <strong>33%</strong>, care plans scheduled at <strong>42%</strong>. Current follow-up models do not meet survivors’ needs; a single pathway addresses these gaps without adding a new handover.",src:["IF","JEFF22"]}
 ];
 
@@ -748,7 +754,7 @@ function riskBlock(){
   <tr><td class="lvl">Intermediate</td><td data-l="Typical profile">Less common adult or childhood-onset cancers; later-stage disease; multimodal therapy; treatment-related comorbidities or late effects; childhood cancer survivors treated with systemic chemotherapy without radiotherapy (e.g. leukaemia, lymphoma without RT)</td><td data-l="Follow-up setting">Shared care between oncology and primary care</td><td data-l="Care lead">Oncologist and a designated GP with survivorship interest</td></tr>
   <tr><td class="lvl">High</td><td data-l="Typical profile">High-risk or complex regimens including radiotherapy, HSCT or CAR-T; CNS tumours; childhood cancer survivors</td><td data-l="Follow-up setting">Specialist long-term follow-up service</td><td data-l="Care lead">Specialist multidisciplinary team with mandatory GP co-management</td></tr>
   </tbody></table></div>
-  <p class="caveat">The profile is holistic and dynamic: psychosocial needs, health literacy, functional status, self-management confidence and preferences count, and the level is reviewed over time ${tags(["JANE2CO","JANE2RS"])}. IF-SurvHub v2 uses low, medium and high; JANE-2 uses low, intermediate and high. Which radiotherapy exposures count as high risk is to be defined with TWG 1.</p>
+  <p class="caveat">The profile is holistic and dynamic: psychosocial needs, health literacy, functional status, self-management confidence and preferences count, and the level is reviewed over time ${tags(["JANE2CO","JANE2RS"])}. IF-SurvHub uses low, medium and high; JANE-2 uses low, intermediate and high. Which radiotherapy exposures count as high risk is to be defined with TWG 1.</p>
   <p class="caveat">In the British Childhood Cancer Survivor Study, the cumulative risk of a serious adverse outcome (subsequent neoplasm, non-neoplastic death or severe chronic condition) by 45 years from diagnosis was 21%, 45% and 69% for NCSI levels 1, 2 and 3, leukaemia survivors excluded ${tags(["FROB17"])}. The JANE-2 framework rests on clinical experience and literature, agreed by expert consensus without a formal method such as Delphi; developing and validating risk stratification tools for adult survivors is a gap EUnetCCC can address ${tags(["JANE2RS","JANE2CO"])}.</p></div>`;
 }
 function pscpBlock(){
@@ -765,7 +771,8 @@ function pscpBlock(){
     ["Primary care handover: named GP and shared-care responsibilities",["IF"]],
     ["Clinical trials pathway and re-screening instructions",["IF"]],
     ["Caregiver health and prevention section; pocket guide for patient and GP",["IF"]],
-    ["Nutritional status and next re-screening date",["TWG11N"]]
+    ["Nutritional status and next re-screening date",["TWG11N"]],
+    ["For every finding: tool, date and result; the action, its owner and due date; the re-screening date. Stored as coded data, not free text",["BXS1"]]
   ];
   return `<div class="dsec"><h3>Personalised survivorship care plan</h3><ul class="pscp">${items.map(([t,s,p])=>`<li>${esc(t)} ${tags(s)}${p?prop():""}</li>`).join("")}</ul></div>`;
 }
@@ -785,7 +792,7 @@ function openStep(i){
   b += s.screen.map(r=>{ u(r.src); return `<tr style="--dc:${DOM[r.d].c}"><td class="dom"><i></i>${esc(DOM[r.d].n)}</td><td>${esc(r.tool)} ${tags(r.src)}${r.p?prop():""}</td><td data-l="Threshold or trigger"><span class="thr">${esc(r.thr)}</span></td><td data-l="Who">${esc(r.who)}</td></tr>`; }).join("");
   b += `</tbody></table></div></div>`;
   if(s.risk){ b += riskBlock(); ["IF","TWG12","JANE2RS","JANE2CO","FROB17"].forEach(k=>used.add(k)); }
-  if(s.pscp){ b += pscpBlock(); ["IF","MAYE14","TWG12","JANE2RS","TWG11N"].forEach(k=>used.add(k)); }
+  if(s.pscp){ b += pscpBlock(); ["IF","MAYE14","TWG12","JANE2RS","TWG11N","BXS1"].forEach(k=>used.add(k)); }
   b += `<div class="dsec"><h3>Survivorship actions at this step</h3>`;
   b += s.actions.map(g=>`<div class="agrp" style="--dc:${DOM[g.d].c}"><div class="dn"><i></i>${esc(DOM[g.d].n)}</div><ul>${g.items.map(([t,src,p])=>{u(src);return `<li>${esc(t)} ${tags(src)}${p?prop():""}</li>`;}).join("")}</ul></div>`).join("");
   b += `</div>`;
